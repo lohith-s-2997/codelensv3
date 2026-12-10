@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #050608;
+    color: #e5e7eb;
+  }
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Hacker subtle glow utilities */
+.glow-green-sm {
+  box-shadow: 0 0 10px -2px rgba(0, 255, 102, 0.25);
+}
+
+.glow-green-md {
+  box-shadow: 0 0 16px -1px rgba(0, 255, 102, 0.35);
+}
+
+.glow-yellow-sm {
+  box-shadow: 0 0 10px -2px rgba(250, 204, 21, 0.3);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 8px rgba(0, 255, 102, 0.4);
+}
+
+/* Technical grid backdrop */
+.hacker-grid {
+  background-image: linear-gradient(to right, rgba(0, 255, 102, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(0, 255, 102, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Blinking terminal cursor */
+@keyframes terminal-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.animate-terminal-blink {
+  animation: terminal-blink 1s step-end infinite;
+}
+
+/* Custom hacker scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #080a0c;
+}
+::-webkit-scrollbar-thumb {
+  background: #19261f;
+  border-radius: 2px;
+  border: 1px solid #0f1c14;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff6644;
+}
+
+/* Monaco CodeLens active source line highlight */
+.codelens-active-line {
+  background-color: rgba(0, 255, 102, 0.12) !important;
+  border-left: 2px solid #00ff66 !important;
+}
+
+.codelens-active-line-glyph {
+  background-color: #00ff66;
+  width: 4px !important;
+  margin-left: 3px;
+  border-radius: 1px;
+  box-shadow: 0 0 6px rgba(0, 255, 102, 0.8);
+}

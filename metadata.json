@@ -1,0 +1,6 @@
+{
+  "name": "CodeLens",
+  "description": "Interactive 3D code execution visualizer for learning programming concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
